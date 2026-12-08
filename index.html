@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<!-- saved from url=(0049)http://online.triduta.id/index-github-verify.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate Verification - PT. Triduta Solusindo Computama</title>
+<style>
+  :root { --navy: #070F24; --accent: #0284C7; --text: #0F172A; --muted: #64748B; --border: #E2E8F0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, #070F24 0%, #0F172A 38%, #F1F5F9 38%, #F1F5F9 100%);
+    min-height: 100vh; padding: 24px 16px 40px; color: var(--text);
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .container { width: 100%; max-width: 480px; }
+  .brand-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; color: #FFFFFF; }
+  .brand-logo { width: 44px; height: 44px; background: #FFFFFF; border-radius: 11px; padding: 5px; display: flex; align-items: center; justify-content: center; }
+  .brand-logo img { width: 100%; height: 100%; object-fit: contain; }
+  .brand-name { font-size: 13px; font-weight: 800; letter-spacing: 0.4px; }
+  .brand-sub { font-size: 11px; color: #94A3B8; }
+  .card { background: #FFFFFF; border-radius: 20px; box-shadow: 0 20px 45px rgba(7, 15, 36, 0.14); overflow: hidden; }
+  .status-banner { padding: 20px 22px; display: flex; align-items: center; gap: 14px; border-bottom: 1px solid var(--border); }
+  .status-active { background: #ECFDF5; color: #065F46; }
+  .status-expiring { background: #FFFBEB; color: #92400E; }
+  .status-invalid { background: #FEF2F2; color: #991B1B; }
+  .status-icon { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900; flex-shrink: 0; }
+  .status-active .status-icon { background: #10B981; color: #FFFFFF; }
+  .status-expiring .status-icon { background: #F59E0B; color: #FFFFFF; }
+  .status-invalid .status-icon { background: #EF4444; color: #FFFFFF; }
+  .status-title { font-size: 14.5px; font-weight: 800; letter-spacing: 0.3px; }
+  .status-desc { font-size: 12px; opacity: 0.92; margin-top: 2px; line-height: 1.4; }
+  .body-content { padding: 22px; }
+  .field-group { padding: 11px 0; border-bottom: 1px dashed var(--border); }
+  .label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); margin-bottom: 3px; }
+  .value { font-size: 14.5px; font-weight: 700; color: var(--text); word-break: break-word; }
+  .value-highlight { color: var(--accent); font-size: 15.5px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px dashed var(--border); }
+  .auth-box { margin-top: 14px; background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 12px; padding: 12px 14px; text-align: center; }
+  .auth-label { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.8px; }
+  .auth-code { font-family: 'Courier New', monospace; font-size: 13.5px; font-weight: 800; color: var(--navy); margin-top: 4px; letter-spacing: 1px; }
+  .algo-tag { display: inline-block; margin-top: 6px; font-size: 10px; font-weight: 700; color: #0284C7; background: #E0F2FE; padding: 2px 8px; border-radius: 99px; }
+  .actions { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 11px 12px; border-radius: 11px; font-size: 12px; font-weight: 700; text-decoration: none; cursor: pointer; border: none; }
+  .btn-primary { background: var(--navy); color: #FFFFFF; }
+  .btn-outline { background: #F1F5F9; color: var(--navy); border: 1px solid #CBD5E1; }
+  .footer-note { margin-top: 18px; text-align: center; font-size: 11px; color: var(--muted); line-height: 1.5; }
+  .footer-note a { color: var(--accent); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand-bar">
+      <div class="brand-logo"><img src="data:image/png;base64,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Gfio+Tj5x/pX+uf7d/wH/Jj9Kf26/kv+3P9t////4Q3WaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvMDYtMTQ6NTY6MjcgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBDUzYgKFdpbmRvd3MpIiB4bXA6Q3JlYXRlRGF0ZT0iMjAxOS0wOC0xMlQwOTozOTowNCswNzowMCIgeG1wOk1ldGFkYXRhRGF0ZT0iMjAxOS0wOC0xMlQwOTozOTowNCswNzowMCIgeG1wOk1vZGlmeURhdGU9IjIwMTktMDgtMTJUMDk6Mzk6MDQrMDc6MDAiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NjlGRjVDNTlBQUJDRTkxMUI5NkFFMDhCOTdCODFFNjciIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NjhGRjVDNTlBQUJDRTkxMUI5NkFFMDhCOTdCODFFNjciIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo2OEZGNUM1OUFBQkNFOTExQjk2QUUwOEI5N0I4MUU2NyIgZGM6Zm9ybWF0PSJpbWFnZS9qcGVnIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIiBwaG90b3Nob3A6SUNDUHJvZmlsZT0ic1JHQiBJRUM2MTk2Ni0yLjEiPiA8eG1wTU06SGlzdG9yeT4gPHJkZjpTZXE+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJjcmVhdGVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjY4RkY1QzU5QUFCQ0U5MTFCOTZBRTA4Qjk3QjgxRTY3IiBzdEV2dDp3aGVuPSIyMDE5LTA4LTEyVDA5OjM5OjA0KzA3OjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgQ1M2IChXaW5kb3dzKSIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6NjlGRjVDNTlBQUJDRTkxMUI5NkFFMDhCOTdCODFFNjciIHN0RXZ0OndoZW49IjIwMTktMDgtMTJUMDk6Mzk6MDQrMDc6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBDUzYgKFdpbmRvd3MpIiBzdEV2dDpjaGFuZ2VkPSIvIi8+IDwvcmRmOlNlcT4gPC94bXBNTTpIaXN0b3J5PiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8P3hwYWNrZXQgZW5kPSJ3Ij8+/9sAQwAGBAUGBQQGBgUGBwcGCAoQCgoJCQoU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" alt="Triduta"></div>
+      <div>
+        <div class="brand-name">PT. TRIDUTA SOLUSINDO COMPUTAMA</div>
+        <div class="brand-sub">Cryptographic Entitlement Verifier (ECDSA P-256)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div id="statusBanner" class="status-banner status-active" style="background: rgb(239, 246, 255); color: rgb(30, 58, 138);">
+        <div id="statusIcon" class="status-icon" style="background: rgb(2, 132, 199);">🛡️</div>
+        <div>
+          <div id="statusTitle" class="status-title">PORTAL VERIFIKASI SERTIFIKAT RESMI</div>
+          <div id="statusDesc" class="status-desc">Silakan pindai (scan) QR Code yang tertera pada Sertifikat Lisensi resmi PT. Triduta Solusindo Computama.</div>
+        </div>
+      </div>
+
+      <div class="body-content">
+        <div class="field-group">
+          <div class="label">Licensed Organization / Customer</div>
+          <div id="valCust" class="value value-highlight">PT. TRIDUTA SOLUSINDO COMPUTAMA</div>
+        </div>
+        <div class="grid-2">
+          <div><div class="label">PO Reference</div><div id="valPo" class="value">ECDSA P-256</div></div>
+          <div><div class="label">Capacity / Qty</div><div id="valQty" class="value">Public Key Active</div></div>
+        </div>
+        <div class="field-group">
+          <div class="label">Subscription / Software Plan</div>
+          <div id="valPlan" class="value">Official Software Entitlement Verifier</div>
+        </div>
+        <div class="grid-2">
+          <div><div class="label">Validity Period</div><div id="valValid" class="value">Zero-Database Architecture</div></div>
+          <div><div class="label">Issued Date</div><div id="valIssued" class="value">triduta.co.id</div></div>
+        </div>
+        <div class="auth-box">
+          <div class="auth-label">Digital Signature Fingerprint</div>
+          <div id="valCode" class="auth-code">READY TO VERIFY</div>
+          <div class="algo-tag">ECDSA P-256 Public Key Verified</div>
+        </div>
+        <div class="actions" id="actionBar" style="display:none;">
+          <button id="btnCal" class="btn btn-outline" type="button">📅 Pengingat Kalender</button>
+          <a id="btnRenew" class="btn btn-primary" href="http://online.triduta.id/index-github-verify.html#">✉️ Ajukan Renewal</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      Validasi kriptografi ECDSA P-256 dilakukan langsung di browser perangkat Anda.<br>
+      Zero Database Exposure • <a href="https://triduta.co.id/" target="_blank">triduta.co.id</a> • <a href="mailto:notification@triduta.co.id">notification@triduta.co.id</a>
+    </div>
+  </div>
+
+  <script>
+    const PUBLIC_JWK = {"kty":"EC","x":"XQ15KOb9wIlGeQsNl9CKReZK6A0F18xk_-ywv22pUB4","y":"TpjXQ0TNxJCHB7LdIFB6851gqZk1G8nigz7wRWAwWD0","crv":"P-256"};
+
+    function b64UrlToBytes(b64u) {
+      const pad = '='.repeat((4 - (b64u.length % 4)) % 4);
+      const b64 = (b64u + pad).replace(/-/g, '+').replace(/_/g, '/');
+      const bin = atob(b64);
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+      return out;
+    }
+
+    function b64UrlToUtf8(b64u) {
+      return new TextDecoder().decode(b64UrlToBytes(b64u));
+    }
+
+    const P256_P = 0xffffffff00000001000000000000000000000000ffffffffffffffffffffffffn;
+    const P256_A = P256_P - 3n;
+    const P256_N = 0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551n;
+    const P256_GX = 0x6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296n;
+    const P256_GY = 0x4fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5n;
+
+    function mod(a, m) { const r = a % m; return r >= 0n ? r : r + m; }
+    function modInv(a, m) {
+      let [t, newT] = [0n, 1n], [r, newR] = [m, mod(a, m)];
+      while (newR !== 0n) {
+        const q = r / newR;
+        [t, newT] = [newT, t - q * newT];
+        [r, newR] = [newR, r - q * newR];
+      }
+      return mod(t, m);
+    }
+    function ptAdd(P, Q) {
+      if (!P) return Q; if (!Q) return P;
+      const [x1, y1] = P, [x2, y2] = Q;
+      if (x1 === x2 && mod(y1 + y2, P256_P) === 0n) return null;
+      const lam = (x1 === x2 && y1 === y2)
+        ? mod((3n * x1 * x1 + P256_A) * modInv(2n * y1, P256_P), P256_P)
+        : mod((y2 - y1) * modInv(x2 - x1, P256_P), P256_P);
+      const x3 = mod(lam * lam - x1 - x2, P256_P);
+      const y3 = mod(lam * (x1 - x3) - y1, P256_P);
+      return [x3, y3];
+    }
+    function ptMul(k, P) {
+      let res = null, addend = P;
+      while (k > 0n) {
+        if (k & 1n) res = ptAdd(res, addend);
+        addend = ptAdd(addend, addend);
+        k >>= 1n;
+      }
+      return res;
+    }
+    function bytesToBigInt(bytes) {
+      let res = 0n;
+      for (const b of bytes) res = (res << 8n) + BigInt(b);
+      return res;
+    }
+    function sha256Bytes(msgBytes) {
+      const K = [
+        0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+        0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+        0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+        0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+        0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+        0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+        0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+        0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2
+      ];
+      let H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+      const l = msgBytes.length;
+      const totalLen = (((l + 8) >> 6) + 1) << 6;
+      const buf = new Uint8Array(totalLen);
+      buf.set(msgBytes);
+      buf[l] = 0x80;
+      const bitLen = BigInt(l) * 8n;
+      const dv = new DataView(buf.buffer);
+      dv.setUint32(totalLen - 8, Number(bitLen >> 32n));
+      dv.setUint32(totalLen - 4, Number(bitLen & 0xffffffffn));
+      const rotr = (x, n) => (x >>> n) | (x << (32 - n));
+      const W = new Uint32Array(64);
+      for (let off = 0; off < totalLen; off += 64) {
+        for (let i = 0; i < 16; i++) W[i] = dv.getUint32(off + i * 4);
+        for (let i = 16; i < 64; i++) {
+          const s0 = rotr(W[i-15], 7) ^ rotr(W[i-15], 18) ^ (W[i-15] >>> 3);
+          const s1 = rotr(W[i-2], 17) ^ rotr(W[i-2], 19) ^ (W[i-2] >>> 10);
+          W[i] = (W[i-16] + s0 + W[i-7] + s1) >>> 0;
+        }
+        let [a,b,c,d,e,f,g,h] = H;
+        for (let i = 0; i < 64; i++) {
+          const S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
+          const ch = (e & f) ^ (~e & g);
+          const temp1 = (h + S1 + ch + K[i] + W[i]) >>> 0;
+          const S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
+          const maj = (a & b) ^ (a & c) ^ (b & c);
+          const temp2 = (S0 + maj) >>> 0;
+          h = g; g = f; f = e; e = (d + temp1) >>> 0;
+          d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+        }
+        H = H.map((v, idx) => (v + [a,b,c,d,e,f,g,h][idx]) >>> 0);
+      }
+      const out = new Uint8Array(32);
+      const outDv = new DataView(out.buffer);
+      H.forEach((v, i) => outDv.setUint32(i * 4, v));
+      return out;
+    }
+
+    function verifyEcdsaP256(msgStr, sigB64Url, jwk) {
+      const sig = b64UrlToBytes(sigB64Url);
+      if (sig.length !== 64) return false;
+      const r = bytesToBigInt(sig.slice(0, 32));
+      const s = bytesToBigInt(sig.slice(32, 64));
+      if (r <= 0n || r >= P256_N || s <= 0n || s >= P256_N) return false;
+      const Q = [bytesToBigInt(b64UrlToBytes(jwk.x)), bytesToBigInt(b64UrlToBytes(jwk.y))];
+      const z = bytesToBigInt(sha256Bytes(new TextEncoder().encode(msgStr)));
+      const w = modInv(s, P256_N);
+      const u1 = mod(z * w, P256_N);
+      const u2 = mod(r * w, P256_N);
+      const R = ptAdd(ptMul(u1, [P256_GX, P256_GY]), ptMul(u2, Q));
+      if (!R) return false;
+      return mod(R[0], P256_N) === r;
+    }
+
+    (() => {
+      const p = new URLSearchParams(window.location.search);
+      const dataB64 = p.get('d') || '';
+      const sigB64 = p.get('s') || '';
+
+      const banner = document.getElementById('statusBanner');
+      const icon = document.getElementById('statusIcon');
+      const title = document.getElementById('statusTitle');
+      const desc = document.getElementById('statusDesc');
+
+      try {
+        if (!dataB64 && !sigB64) {
+          banner.className = 'status-banner status-active';
+          banner.style.background = '#EFF6FF';
+          banner.style.color = '#1E3A8A';
+          icon.style.background = '#0284C7';
+          icon.textContent = '🛡️';
+          title.textContent = 'PORTAL VERIFIKASI SERTIFIKAT RESMI';
+          desc.textContent = 'Silakan pindai (scan) QR Code yang tertera pada Sertifikat Lisensi resmi PT. Triduta Solusindo Computama.';
+          document.getElementById('valCust').textContent = 'PT. TRIDUTA SOLUSINDO COMPUTAMA';
+          document.getElementById('valPo').textContent = 'ECDSA P-256';
+          document.getElementById('valQty').textContent = 'Public Key Active';
+          document.getElementById('valPlan').textContent = 'Official Software Entitlement Verifier';
+          document.getElementById('valValid').textContent = 'Zero-Database Architecture';
+          document.getElementById('valIssued').textContent = 'triduta.co.id';
+          document.getElementById('valCode').textContent = 'READY TO VERIFY';
+          return;
+        }
+        if (!dataB64 || !sigB64) throw new Error('Parameter tidak lengkap');
+
+        const raw = JSON.parse(b64UrlToUtf8(dataB64));
+        const d = Array.isArray(raw)
+          ? { cust: raw[0], po: raw[1], plan: raw[2], qty: raw[3], valid: raw[4], issued: raw[5], exp: raw[6] }
+          : raw;
+
+        document.getElementById('valCust').textContent = d.cust || '-';
+        document.getElementById('valPo').textContent = d.po || '-';
+        document.getElementById('valPlan').textContent = d.plan || '-';
+        document.getElementById('valQty').textContent = d.qty || '-';
+        document.getElementById('valValid').textContent = d.valid || '-';
+        document.getElementById('valIssued').textContent = d.issued || '-';
+
+        const fpBytes = sha256Bytes(new TextEncoder().encode(sigB64));
+        const fpHex = Array.from(fpBytes).map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
+        document.getElementById('valCode').textContent = 'TSC-' + fpHex.slice(0,4) + '-' + fpHex.slice(4,8) + '-' + fpHex.slice(8,12);
+
+        const isValid = verifyEcdsaP256(dataB64, sigB64, PUBLIC_JWK);
+        if (!isValid) {
+          banner.className = 'status-banner status-invalid';
+          icon.textContent = '✕';
+          title.textContent = 'INVALID / TAMPERED CERTIFICATE';
+          desc.textContent = 'PERINGATAN: Tanda tangan digital tidak cocok! Data sertifikat telah dimodifikasi atau dipalsukan.';
+          return;
+        }
+
+        document.getElementById('actionBar').style.display = 'grid';
+        const subj = encodeURIComponent('[RENEWAL REQUEST] ' + d.cust + ' - PO ' + d.po);
+        const body = encodeURIComponent(
+          'Halo Tim PT. Triduta Solusindo Computama,\n\n' +
+          'Kami ingin mengajukan informasi penawaran perpanjangan (renewal) untuk lisensi berikut:\n' +
+          '- Customer : ' + d.cust + '\n' +
+          '- PO Ref   : ' + d.po + '\n' +
+          '- Plan     : ' + d.plan + ' (' + d.qty + ')\n' +
+          '- Valid    : ' + d.valid + '\n' +
+          '- Auth-FP  : ' + document.getElementById('valCode').textContent + '\n\nTerima kasih.'
+        );
+        document.getElementById('btnRenew').href = 'mailto:notification@triduta.co.id?subject=' + subj + '&body=' + body;
+
+        document.getElementById('btnCal').addEventListener('click', () => {
+          const expClean = (d.exp || '2027-11-17').replace(/-/g, '');
+          const ics = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'BEGIN:VEVENT',
+            'SUMMARY:Renewal Lisensi: ' + d.plan + ' (' + d.cust + ')',
+            'DESCRIPTION:PO Ref: ' + d.po + ' | Hubungi notification@triduta.co.id',
+            'DTSTART;VALUE=DATE:' + expClean,
+            'DTEND;VALUE=DATE:' + expClean,
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+          const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'Renewal-' + d.po + '.ics';
+          a.click();
+        });
+
+        const expDate = new Date(d.exp + 'T23:59:59');
+        const diffDays = Math.ceil((expDate - new Date()) / (1000 * 60 * 60 * 24));
+        if (!isNaN(diffDays) && diffDays < 0) {
+          banner.className = 'status-banner status-invalid';
+          icon.textContent = '!';
+          title.textContent = 'GENUINE LICENSE — EXPIRED';
+          desc.textContent = 'Tanda tangan asli Triduta, namun masa berlaku berakhir ' + Math.abs(diffDays) + ' hari lalu.';
+        } else if (!isNaN(diffDays) && diffDays <= 30) {
+          banner.className = 'status-banner status-expiring';
+          icon.textContent = '⏳';
+          title.textContent = 'GENUINE — EXPIRING IN ' + diffDays + ' DAYS';
+          desc.textContent = 'Sertifikat asli terverifikasi. Segera jadwalkan perpanjangan.';
+        } else {
+          banner.className = 'status-banner status-active';
+          icon.textContent = '✓';
+          title.textContent = 'VERIFIED GENUINE LICENSE';
+          desc.textContent = 'Tanda tangan kriptografi ECDSA P-256 valid (' + diffDays + ' hari tersisa).';
+        }
+      } catch (err) {
+        banner.className = 'status-banner status-invalid';
+        icon.textContent = '✕';
+        title.textContent = 'VERIFICATION FAILED';
+        desc.textContent = 'Format URL sertifikat tidak valid atau rusak.';
+      }
+    })();
+  </script>
+
+</body></html>
